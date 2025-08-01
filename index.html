@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>EisenCatcher Rock na Praça</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header id="site-header">
+    <img src="assets/sprites/logo-header.png" alt="Logo Header" id="header-logo">
+  </header>
+
+  <div id="game">
+    <div id="background-layer"></div>
+
+    <!-- Tela de início -->
+    <div id="start-screen">
+      <img src="assets/sprites/logo.png" alt="Logo EisenCatcher" id="game-logo" />
+      <button id="start-btn">JOGAR</button>
+    </div>
+
+    <div id="player"></div>
+    <div id="score">PONTUAÇÃO: 0</div>
+    <div id="lives"></div>
+
+    <!-- Tela de Game Over -->
+    <div id="game-over">
+      <h2>VOCÊ FOI DERRUBADO!</h2>
+      <p id="final-score"></p>
+      <p class="promo-line">DIAS 4 E 5 DE OUTUBRO TEM ROCK NA PRAÇA NA ARENA!</p>
+      <p class="promo-line">NÃO DEIXE ESSA OPORTUNIDADE CAIR COMO AS LATINHAS!</p>
+      <button id="retry">TENTAR NOVAMENTE</button>
+    </div>
+  </div>
+
+  <!-- Efeitos sonoros -->
+  <audio id="collect-sound" src="assets/sounds/collect.wav" preload="auto"></audio>
+  <audio id="lose-life-sound" src="assets/sounds/lose-life.wav" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
